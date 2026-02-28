@@ -57,4 +57,4 @@ The primary focus of this project is EC2 instance replication using AMI.
 
 👨‍💻 Author
 Aryan Kamboj
-Cloud & DevOps Enthusiast
+Cloud Enthusiast
